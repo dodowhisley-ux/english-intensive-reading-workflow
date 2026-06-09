@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Local secrets and environment files
+.env
+.env.*
+*.secret
+*.key
+
+# Generated local outputs and Feishu / Lark temporary data
+outputs/
+
+# Feishu / Lark local auth and temporary data
+.lark-cli/
+
+# Optional local logs
+*.log

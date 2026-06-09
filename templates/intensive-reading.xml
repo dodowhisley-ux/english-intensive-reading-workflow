@@ -1,0 +1,96 @@
+<title>MMDD | Dodo&apos;s Intensive reading | English Article Title</title>
+
+<whiteboard type="svg"><svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#EFF6FF"/>
+      <stop offset="0.55" stop-color="#F5F3FF"/>
+      <stop offset="1" stop-color="#ECFDF5"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" x2="1">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="0.55" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect x="56" y="52" width="1092" height="256" rx="28" fill="#FFFFFF" opacity="0.9" stroke="#BFDBFE"/>
+  <rect x="56" y="52" width="12" height="256" rx="6" fill="url(#bar)"/>
+  <text x="96" y="112" font-family="Inter, Arial, sans-serif" font-size="24" fill="#2563EB" font-weight="700">Dodo&apos;s Intensive Reading</text>
+  <text x="96" y="178" font-family="Georgia, Times New Roman, serif" font-size="38" fill="#111827" font-weight="700">English Article Title</text>
+  <text x="96" y="226" font-family="Inter, Arial, sans-serif" font-size="25" fill="#4B5563">Category · IELTS expression · Workplace English</text>
+  <text x="96" y="272" font-family="Inter, Arial, sans-serif" font-size="20" fill="#6B7280">Day X · Category · Reading practice</text>
+</svg></whiteboard>
+
+<checkbox done="false">今日精读完成后打勾</checkbox>
+
+<h1>一、文章梗概</h1>
+<callout emoji="✅" background-color="light-blue" border-color="blue">
+  <ul>
+    <li><b>来源：</b>Source name</li>
+    <li><b>作者：</b>Author name</li>
+    <li><b>原文链接：</b><a href="https://example.com">Article link</a></li>
+    <li><b>核心观点：</b>Summarize the article&apos;s main argument.</li>
+    <li><b>阅读价值：</b>Explain why this article is useful for IELTS / workplace English / communication studies.</li>
+  </ul>
+</callout>
+
+<hr/>
+
+<h1>二、英文精读与中文理解</h1>
+<callout emoji="🎨" background-color="light-gray" border-color="gray">
+  <p><b>文内标注说明：</b><span background-color="light-yellow">黄色</span> = 值得摘录的观点；<span background-color="light-orange">橙色</span> = 核心逻辑；<span background-color="light-red">红色</span> = 可迁移表达。</p>
+</callout>
+
+<callout emoji="📄" background-color="light-gray" border-color="gray">
+  <p><b>English Reading Notes</b></p>
+  <p>Write copyright-friendly English notes, short excerpts and paraphrased analysis here.</p>
+</callout>
+
+<callout emoji="🌿" background-color="light-gray" border-color="gray">
+  <p><b>中文理解</b></p>
+  <p>Write the Chinese explanation here.</p>
+</callout>
+
+<hr/>
+
+<h1>三、值得学习的词汇</h1>
+<callout emoji="🔖" background-color="light-yellow" border-color="yellow">
+  <ul>
+    <li><b><span background-color="light-red">keyword</span></b>：中文解释；可迁移表达。</li>
+  </ul>
+</callout>
+
+<h1>四、值得积累的词组</h1>
+<callout emoji="🧩" background-color="light-green" border-color="green">
+  <ul>
+    <li><b>useful phrase</b>：中文解释。</li>
+  </ul>
+</callout>
+
+<h1>五、值得模仿的句式</h1>
+<callout emoji="⭐" background-color="light-blue" border-color="blue">
+  <p><b>A is not just B; it is also C.</b></p>
+  <p>仿写：Communication is not just information exchange; it is also a way to build trust.</p>
+</callout>
+
+<h1>六、雅思可用观点 / 表达迁移</h1>
+<grid>
+  <column width-ratio="0.5">
+    <callout emoji="📝" background-color="light-purple" border-color="purple">
+      <p><b>IELTS 可用观点</b></p>
+      <ul>
+        <li>Point one.</li>
+      </ul>
+    </callout>
+  </column>
+  <column width-ratio="0.5">
+    <callout emoji="💼" background-color="light-purple" border-color="purple">
+      <p><b>表达迁移</b></p>
+      <ul>
+        <li>Workplace expression.</li>
+      </ul>
+    </callout>
+  </column>
+</grid>
+
